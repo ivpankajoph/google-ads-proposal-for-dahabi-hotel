@@ -1,0 +1,7 @@
+{
+  "name": "Dahabi Hotel Ads Proposal",
+  "description": "An interactive, high-conversion Google Ads promotion proposal for Dahabi Hotel, featuring modern UI/UX and an AI-powered campaign assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
